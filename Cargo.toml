@@ -1,0 +1,11 @@
+[package]
+name = "quickstart-dioxus"
+version = "0.1.0"
+edition = "2024"
+description = "Quickstart template for building, packaging, and publishing Dioxus Desktop (Rust) apps with Fastforge"
+homepage = "https://fastforge.dev"
+license = "MIT"
+authors = ["Fastforge <team@fastforge.dev>"]
+
+[dependencies]
+dioxus = { version = "0.7", features = ["desktop"] }

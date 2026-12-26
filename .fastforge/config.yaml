@@ -1,0 +1,8 @@
+project:
+  display_name: Quickstart Dioxus
+  app_id: dev.fastforge.quickstart-dioxus
+  description: Quickstart template for building, packaging, and publishing Dioxus Desktop (Rust) apps with Fastforge
+  homepage: https://fastforge.dev
+  icon: assets/icon.png
+  license: MIT
+  maintainer: Fastforge <team@fastforge.dev>
